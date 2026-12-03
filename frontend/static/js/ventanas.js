@@ -104,6 +104,10 @@ function aplicarCaja(nodo, caja) {
   nodo.style.top = `${Math.round(caja.top)}px`;
   nodo.style.width = `${Math.round(caja.width)}px`;
   nodo.style.height = `${Math.round(caja.height)}px`;
+  
+  // Disparar eventos de redimensionamiento para que los gráficos y tablas se ajusten
+  nodo.dispatchEvent(new Event('resize', { bubbles: true }));
+  window.dispatchEvent(new Event('resize'));
 }
 
 function cajaMaximizada() {
