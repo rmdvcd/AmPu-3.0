@@ -2428,15 +2428,16 @@ dialog.modal--ayuda {
   max-width: 100%;
 }
 
-.ventana__cuerpo .lectura-dialogo {
-  width: 100%;
-  max-width: 72ch;
-  margin-inline: auto;
-}
-
-.ventana__cuerpo .lectura-dialogo > .articulo-cabecera {
-  margin-bottom: 16px;
-}
+  .ventana__cuerpo .grafico-envoltura,
+  .ventana__cuerpo .grafico,
+  .ventana__cuerpo .tabla-scroll,
+  .ventana__cuerpo .panel__cuerpo,
+  .ventana__cuerpo .vista,
+  .ventana__cuerpo .rejilla {
+    height: 100%;
+    min-height: 0;
+    overflow: auto;
+  }
 
 .ventana__pie {
   display: flex;
